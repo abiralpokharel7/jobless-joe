@@ -5,7 +5,7 @@
 body{
     margin: 0;
     padding: 33px;
-    background-color:  #000000;;
+    background-color:  #000000;
     color: #33ff33;
     font-family: "Departure Mono", monospace;
 }
@@ -22,4 +22,27 @@ body{
 
 @keyframes blink{
     50% {opacity: 0;}
+}
+.window{
+    position: absolute;
+    left: 330px;
+    top: 275px;
+    width: 396px;
+    background-color: #c0c0c0;
+    color: #000000;
+    border: 3px solid;
+    border-color:  #ffffff #404040 #404040 #ffffff;
+    font-size: 22px;
+}
+.title-bar {
+  background: #000080;
+  color: #ffffff;
+  padding: 6px 11px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.window-text {
+  margin: 0;
+  padding: 22px;
 }
