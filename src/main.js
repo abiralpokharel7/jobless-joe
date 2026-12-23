@@ -18,3 +18,4 @@ new GameWindow(
   "1 new email",
   "Unfortunately, we went with someone who has 10 years of experience (You suck!). It was an internship. ",
 );
+new GameWindow("Mom", "Did you get a job yet?");

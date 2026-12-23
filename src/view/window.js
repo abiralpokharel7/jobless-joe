@@ -5,8 +5,16 @@ export class GameWindow {
 
     this.bar = document.createElement("div");
     this.bar.className = "title-bar";
-
     this.bar.textContent = title;
+
+    this.closeButton = document.createElement("button");
+    this.closeButton.className = "close-button";
+    this.closeButton.textContent = "X";
+    this.closeButton.addEventListener("pointerdown", (event) =>
+      event.stopPropagation(),
+    );
+    this.closeButton.addEventListener("click", () => this.close());
+    this.bar.append(this.closeButton);
 
     this.body = document.createElement("p");
     this.body.textContent = text;
@@ -14,6 +22,10 @@ export class GameWindow {
     this.box.append(this.bar, this.body);
     document.body.append(this.box);
     this.makeDraggable();
+  }
+  //close window on x
+  close() {
+    this.box.remove();
   }
   makeDraggable() {
     this.bar.addEventListener("pointerdown", (event) => {
